@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Histoire des jeux de cartes et de stratégie en France | Thomas Girard</title>
+  <meta name="description" content="Repères historiques sur les jeux de cartes en France : ateliers de cartiers, portrait de Paris, naissance du calcul des probabilités et traditions de stratégie.">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Thomas Girard">
+  <link rel="canonical" href="https://tgirard-notes73.onrender.com/">
+  <style>
+    :root {
+      --sable: #f7f3ec;
+      --feuille: #ffffff;
+      --charbon: #2e2925;
+      --bronze: #8c5a2b;
+      --encre: #24201d;
+      --attenue: #5e554d;
+      --trait: #ded5c8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--sable);
+      color: var(--encre);
+      font-family: Verdana, Geneva, Tahoma, sans-serif;
+      font-size: 14.8px;
+      line-height: 1.7;
+    }
+    .hist-entete {
+      background: var(--feuille);
+      border-bottom: 3px solid var(--charbon);
+      padding: 1.5rem 1.25rem;
+    }
+    .hist-entete-interne {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+    .hist-surtitre {
+      font-size: 0.77rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--bronze);
+    }
+    h1, h2, h3 {
+      font-family: Cambria, "Palatino Linotype", Georgia, serif;
+      color: var(--charbon);
+    }
+    .hist-entete-interne h1 {
+      margin: 0.4rem 0 0.45rem;
+      font-size: 1.88rem;
+      line-height: 1.24;
+    }
+    .hist-chapeau {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--attenue);
+    }
+    .hist-layout {
+      max-width: 960px;
+      margin: 1.8rem auto 2.6rem;
+      padding: 0 1.25rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 250px;
+      gap: 1.4rem;
+      align-items: start;
+    }
+    @media (max-width: 780px) {
+      .hist-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+    article.hist-article {
+      background: var(--feuille);
+      border: 1px solid var(--trait);
+      padding: 1.85rem 2rem;
+    }
+    @media (max-width: 600px) {
+      article.hist-article {
+        padding: 1.35rem 1.1rem;
+      }
+    }
+    article.hist-article h2 {
+      margin: 1.75rem 0 0.65rem;
+      font-size: 1.28rem;
+    }
+    article.hist-article h2:first-child {
+      margin-top: 0;
+    }
+    ol.hist-chronologie {
+      list-style: none;
+      padding: 0;
+      margin: 1rem 0 1.4rem;
+      counter-reset: periode;
+    }
+    ol.hist-chronologie li {
+      counter-increment: periode;
+      position: relative;
+      padding-left: 2.35rem;
+      margin-bottom: 0.85rem;
+    }
+    ol.hist-chronologie li::before {
+      content: counter(periode);
+      position: absolute;
+      left: 0;
+      top: 0.15rem;
+      width: 1.55rem;
+      height: 1.55rem;
+      border-radius: 50%;
+      background: var(--bronze);
+      color: #ffffff;
+      font-size: 0.82rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    table.hist-repere-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.1rem 0 1.35rem;
+      font-size: 0.87rem;
+    }
+    table.hist-repere-table th,
+    table.hist-repere-table td {
+      border: 1px solid var(--trait);
+      padding: 0.55rem 0.65rem;
+      text-align: left;
+    }
+    table.hist-repere-table th {
+      background: #efe8dd;
+      color: var(--charbon);
+    }
+    aside.hist-colonne {
+      background: var(--feuille);
+      border: 1px solid var(--trait);
+      border-top: 4px solid var(--bronze);
+      padding: 1.25rem;
+      font-size: 0.87rem;
+      color: var(--attenue);
+    }
+    aside.hist-colonne h2 {
+      margin: 0 0 0.6rem;
+      font-size: 1.05rem;
+    }
+    aside.hist-colonne ul {
+      padding-left: 1.05rem;
+      margin: 0 0 1rem;
+    }
+    aside.hist-colonne li {
+      margin-bottom: 0.45rem;
+    }
+    footer.hist-pied {
+      max-width: 960px;
+      margin: 0 auto 2.5rem;
+      padding: 0 1.25rem;
+      font-size: 0.82rem;
+      color: var(--attenue);
+    }
+    a {
+      color: var(--bronze);
+      font-weight: 700;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Histoire des jeux de cartes et de stratégie en France : des cartiers aux traités de probabilités",
+    "description": "Parcours historique des jeux de cartes français, de la fixation des quatre enseignes à la fin du XVe siècle jusqu'aux grands jeux de stratégie pratiqués en club.",
+    "inLanguage": "fr-FR",
+    "datePublished": "2026-12-04",
+    "dateModified": "2026-12-04",
+    "author": {
+      "@type": "Person",
+      "name": "Thomas Girard",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Bordeaux, France"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="hist-entete">
+    <div class="hist-entete-interne">
+      <div class="hist-surtitre">Histoire et culture des jeux | Bordeaux, France | 2026-12-04</div>
+      <h1>Histoire des jeux de cartes et de stratégie en France : des cartiers aux traités de probabilités</h1>
+      <p class="hist-chapeau">Par Thomas Girard : comment un artisanat d'imprimerie régional a façonné les jeux de cartes modernes et inspiré les mathématiques françaises.</p>
+    </div>
+  </header>
+
+  <div class="hist-layout">
+    <main>
+      <article class="hist-article">
+        <h2>1. L'essor des ateliers de cartiers et des quatre enseignes</h2>
+        <p>Apparues en Europe à la fin du XIVe siècle, les cartes à jouer connaissent en France un tournant décisif vers la fin du XVe siècle. Les maîtres cartiers de Lyon, Rouen et Paris simplifient les symboles italiens ou allemands pour graver quatre enseignes faciles à reproduire au pochoir en deux couleurs : pique, cœur, carreau et trèfle.</p>
+        <p>Les collections patrimoniales conservées par la <a href="https://www.bnf.fr/" rel="noopener noreferrer">Bibliothèque nationale de France</a> montrent comment cette standardisation a permis de baisser le coût de fabrication tout en diffusant le modèle dit « portrait de Paris » dans toute l'Europe.</p>
+
+        <h2>2. Quatre jalons marquants de la culture du jeu en France</h2>
+        <p>De l'imprimerie artisanale aux fédérations associatives contemporaines recensées sur les portails publics comme <a href="https://www.service-public.gouv.fr/" rel="noopener noreferrer">Service-Public.fr</a> pour la vie associative, quatre grandes étapes éclairent cette histoire :</p>
+        <ol class="hist-chronologie">
+          <li><strong>Fin du XVe siècle :</strong> fixation des quatre enseignes françaises et essor des ateliers régionaux de gravure sur bois.</li>
+          <li><strong>1654 :</strong> correspondance entre Blaise Pascal et Pierre de Fermat sur le problème des partis, acte fondateur du calcul des probabilités.</li>
+          <li><strong>XVIIIe et XIXe siècles :</strong> rédaction de règles imprimées de piquet, de whist puis de tarot français dans les cafés et cercles de lecture.</li>
+          <li><strong>XXe siècle :</strong> structuration de clubs et de compétitions de bridge, de tarot, d'échecs et de belote centrés sur la réflexion et la mémoire.</li>
+        </ol>
+
+        <h2>3. Comparatif de trois grands jeux de réflexion classiques</h2>
+        <p>Au-delà du tirage initial des cartes, la part de raisonnement, de gestion de l'information partielle et de coordination varie fortement d'une discipline à l'autre.</p>
+        <table class="hist-repere-table">
+          <thead>
+            <tr>
+              <th>Jeu classique</th>
+              <th>Information disponible</th>
+              <th>Compétence dominante</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tarot français (78 cartes)</td>
+              <td>Imparfaite (mains cachées)</td>
+              <td>Comptage d'atouts et coopération en défense</td>
+            </tr>
+            <tr>
+              <td>Bridge de compétition</td>
+              <td>Imparfaite puis partielle</td>
+              <td>Système d'enchères, logique et probabilité de répartition</td>
+            </tr>
+            <tr>
+              <td>Échecs</td>
+              <td>Information complète</td>
+              <td>Calcul de variantes, structure et gestion du temps</td>
+            </tr>
+          </tbody>
+        </table>
+        <p>Étudier ces jeux sous l'angle historique rappelle que le plaisir de la table tient avant tout à la clarté des règles, à l'échange convivial et à la qualité des choix effectués face à l'incertitude.</p>
+      </article>
+    </main>
+
+    <aside class="hist-colonne">
+      <h2>Repères culturels</h2>
+      <ul>
+        <li>Quatre enseignes françaises fixées dès la fin du XVe siècle.</li>
+        <li>Problème des partis étudié par Pascal et Fermat en 1654.</li>
+        <li>Rôle central de la vie associative et des clubs locaux en France.</li>
+      </ul>
+      <h2>À propos</h2>
+      <p><strong>Thomas Girard</strong> publie depuis Bordeaux des notes documentaires sur l'histoire des jeux, les probabilités, l'analyse sportive et la prévention. Contenu purement informatif.</p>
+    </aside>
+  </div>
+
+  <footer class="hist-pied">
+    Thomas Girard | Bordeaux, France | Carnet indépendant d'histoire et de culture des jeux (2026-12-04)
+  </footer>
+</body>
+</html>
